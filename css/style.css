@@ -320,14 +320,14 @@ body {
     display: none;
 }
 .left .close{
-    display: none;
+    display: none; 
 }
 
 @media (max-width: 1200px){
     .left{
         position: absolute;
         left: -130%;
-        transition: all 0.3s;
+        transition: all 0.3s; 
         background-color: black;
         padding: 10px;
         height: 100vh;
